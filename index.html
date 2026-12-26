@@ -480,7 +480,11 @@ figcaption,.note{font-size:.9rem!important;line-height:1.55}
  .foot-col a{display:inline-flex;align-items:center;min-height:44px}
 }
 @media(max-width:420px){.brand small{display:none}}
-</style></head>
+</style><style>
+/* ajustes de layout */
+.mobile-bar{transition:transform .3s ease,opacity .3s ease}.mobile-bar.fora{transform:translateY(140%);opacity:0;pointer-events:none}
+</style>
+</head>
 <body>
 <a class="skip-link" href="#topo">Pular para o conteúdo</a>
 
@@ -1075,5 +1079,6 @@ figcaption,.note{font-size:.9rem!important;line-height:1.55}
   }
 })();
 </script>
+<script>(function(){var b=document.querySelector('.mobile-bar');if(!b)return;function u(){b.classList.toggle('fora',scrollY<innerHeight*.7)}addEventListener('scroll',u,{passive:true});u()})();</script>
 </body>
 </html>
